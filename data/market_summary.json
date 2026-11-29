@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-27",
-  "prev_date": "2026-11-26",
+  "date": "2026-11-29",
+  "prev_date": "2026-11-27",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,33 +11,28 @@
       "hot_types": [
         {
           "name": "",
-          "score": 159000,
-          "new_count": 11,
-          "dropped_count": 11,
+          "score": 180000,
+          "new_count": 14,
+          "dropped_count": 15,
           "read_count": 21,
-          "read_growth_total": 159000.0,
+          "read_growth_total": 180000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 4,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 2,
+          "count": 3,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 1,
+          "count": 2,
           "category_count": 1
         },
         {
           "name": "异能",
-          "count": 1,
+          "count": 2,
           "category_count": 1
         }
       ]
@@ -51,22 +46,27 @@
       "hot_types": [
         {
           "name": "",
-          "score": 265000,
-          "new_count": 23,
-          "dropped_count": 23,
+          "score": 291000,
+          "new_count": 26,
+          "dropped_count": 27,
           "read_count": 42,
-          "read_growth_total": 265000.0,
+          "read_growth_total": 291000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 7,
+          "count": 6,
           "category_count": 1
         },
         {
-          "name": "修仙",
+          "name": "种田",
+          "count": 3,
+          "category_count": 1
+        },
+        {
+          "name": "异能",
           "count": 2,
           "category_count": 1
         },
@@ -76,17 +76,7 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 1,
-          "category_count": 1
-        },
-        {
           "name": "美食",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "异能",
           "count": 1,
           "category_count": 1
         },
@@ -106,23 +96,28 @@
       "hot_types": [
         {
           "name": "",
-          "score": 639000,
-          "new_count": 56,
-          "dropped_count": 56,
+          "score": 645000,
+          "new_count": 59,
+          "dropped_count": 60,
           "read_count": 90,
-          "read_growth_total": 639000.0,
+          "read_growth_total": 645000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 10,
+          "count": 8,
           "category_count": 1
         },
         {
           "name": "反派",
-          "count": 5,
+          "count": 4,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
+          "count": 3,
           "category_count": 1
         },
         {
@@ -131,7 +126,7 @@
           "category_count": 1
         },
         {
-          "name": "修仙",
+          "name": "异能",
           "count": 2,
           "category_count": 1
         },
@@ -151,22 +146,12 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 1,
-          "category_count": 1
-        },
-        {
           "name": "美食",
           "count": 1,
           "category_count": 1
         },
         {
           "name": "天灾",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "异能",
           "count": 1,
           "category_count": 1
         },
@@ -186,23 +171,28 @@
       "hot_types": [
         {
           "name": "",
-          "score": 707000,
-          "new_count": 79,
-          "dropped_count": 59,
-          "read_count": 99,
-          "read_growth_total": 707000.0,
-          "active_days": 34
+          "score": 748000,
+          "new_count": 83,
+          "dropped_count": 64,
+          "read_count": 102,
+          "read_growth_total": 748000.0,
+          "active_days": 35
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 10,
+          "count": 8,
           "category_count": 1
         },
         {
           "name": "反派",
-          "count": 5,
+          "count": 4,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
+          "count": 3,
           "category_count": 1
         },
         {
@@ -211,7 +201,7 @@
           "category_count": 1
         },
         {
-          "name": "修仙",
+          "name": "异能",
           "count": 2,
           "category_count": 1
         },
@@ -231,22 +221,12 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 1,
-          "category_count": 1
-        },
-        {
           "name": "美食",
           "count": 1,
           "category_count": 1
         },
         {
           "name": "天灾",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "异能",
           "count": 1,
           "category_count": 1
         },
