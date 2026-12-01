@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "prev_date": "2026-11-29",
+  "date": "2026-12-01",
+  "prev_date": "2026-11-30",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,28 +11,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 164000,
-          "new_count": 17,
-          "dropped_count": 17,
+          "score": 201000,
+          "new_count": 18,
+          "dropped_count": 18,
           "read_count": 21,
-          "read_growth_total": 164000.0,
+          "read_growth_total": 201000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 6,
+          "count": 8,
           "category_count": 1
         },
         {
           "name": "修仙",
           "count": 3,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
-          "count": 2,
           "category_count": 1
         },
         {
@@ -42,6 +37,11 @@
         },
         {
           "name": "重生",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
           "count": 1,
           "category_count": 1
         }
@@ -56,23 +56,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 292000,
-          "new_count": 29,
-          "dropped_count": 29,
+          "score": 340000,
+          "new_count": 30,
+          "dropped_count": 30,
           "read_count": 42,
-          "read_growth_total": 292000.0,
+          "read_growth_total": 340000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 9,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
-          "count": 3,
+          "count": 11,
           "category_count": 1
         },
         {
@@ -87,6 +82,11 @@
         },
         {
           "name": "重生",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
           "count": 1,
           "category_count": 1
         },
@@ -111,23 +111,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 627000,
-          "new_count": 62,
-          "dropped_count": 62,
+          "score": 668000,
+          "new_count": 61,
+          "dropped_count": 61,
           "read_count": 90,
-          "read_growth_total": 627000.0,
+          "read_growth_total": 668000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 11,
-          "category_count": 1
-        },
-        {
-          "name": "反派",
-          "count": 4,
+          "count": 13,
           "category_count": 1
         },
         {
@@ -136,7 +131,7 @@
           "category_count": 1
         },
         {
-          "name": "种田",
+          "name": "反派",
           "count": 3,
           "category_count": 1
         },
@@ -151,17 +146,17 @@
           "category_count": 1
         },
         {
-          "name": "穿书",
-          "count": 1,
-          "category_count": 1
-        },
-        {
           "name": "团宠",
           "count": 1,
           "category_count": 1
         },
         {
           "name": "幼崽",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
           "count": 1,
           "category_count": 1
         },
@@ -191,18 +186,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 765000,
-          "new_count": 88,
-          "dropped_count": 68,
-          "read_count": 105,
-          "read_growth_total": 765000.0,
-          "active_days": 36
+          "score": 829000,
+          "new_count": 90,
+          "dropped_count": 70,
+          "read_count": 108,
+          "read_growth_total": 829000.0,
+          "active_days": 37
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 11,
+          "count": 13,
           "category_count": 1
         },
         {
@@ -212,11 +207,6 @@
         },
         {
           "name": "重生",
-          "count": 3,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
           "count": 3,
           "category_count": 1
         },
@@ -242,6 +232,11 @@
         },
         {
           "name": "幼崽",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
           "count": 1,
           "category_count": 1
         },
