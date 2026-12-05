@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "prev_date": "2026-12-02",
+  "date": "2026-12-05",
+  "prev_date": "2026-12-04",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,18 +11,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 236000,
-          "new_count": 18,
-          "dropped_count": 18,
+          "score": 243000,
+          "new_count": 19,
+          "dropped_count": 19,
           "read_count": 21,
-          "read_growth_total": 236000.0,
+          "read_growth_total": 243000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 5,
+          "count": 6,
           "category_count": 1
         },
         {
@@ -56,23 +56,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 383000,
+          "score": 398000,
           "new_count": 30,
           "dropped_count": 30,
           "read_count": 42,
-          "read_growth_total": 383000.0,
+          "read_growth_total": 398000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 8,
+          "count": 9,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 4,
+          "count": 3,
           "category_count": 1
         },
         {
@@ -101,18 +101,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 690000,
-          "new_count": 57,
-          "dropped_count": 57,
+          "score": 694000,
+          "new_count": 58,
+          "dropped_count": 58,
           "read_count": 90,
-          "read_growth_total": 690000.0,
+          "read_growth_total": 694000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 11,
+          "count": 12,
           "category_count": 1
         },
         {
@@ -166,18 +166,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 907000,
-          "new_count": 93,
-          "dropped_count": 73,
-          "read_count": 114,
-          "read_growth_total": 907000.0,
-          "active_days": 39
+          "score": 929000,
+          "new_count": 95,
+          "dropped_count": 75,
+          "read_count": 117,
+          "read_growth_total": 929000.0,
+          "active_days": 40
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 12,
+          "count": 13,
           "category_count": 1
         },
         {
