@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "prev_date": "2026-12-05",
+  "date": "2026-12-07",
+  "prev_date": "2026-12-06",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,23 +11,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 248000,
-          "new_count": 18,
-          "dropped_count": 19,
+          "score": 227000,
+          "new_count": 17,
+          "dropped_count": 16,
           "read_count": 21,
-          "read_growth_total": 248000.0,
+          "read_growth_total": 227000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 6,
+          "count": 5,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 3,
+          "count": 2,
           "category_count": 1
         },
         {
@@ -57,8 +57,8 @@
         {
           "name": "",
           "score": 407000,
-          "new_count": 29,
-          "dropped_count": 30,
+          "new_count": 31,
+          "dropped_count": 31,
           "read_count": 42,
           "read_growth_total": 407000.0,
           "active_days": 14
@@ -67,7 +67,7 @@
       "hot_themes": [
         {
           "name": "系统",
-          "count": 10,
+          "count": 9,
           "category_count": 1
         },
         {
@@ -106,18 +106,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 679000,
+          "score": 650000,
           "new_count": 58,
-          "dropped_count": 59,
+          "dropped_count": 58,
           "read_count": 90,
-          "read_growth_total": 679000.0,
+          "read_growth_total": 650000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 12,
+          "count": 11,
           "category_count": 1
         },
         {
@@ -142,11 +142,6 @@
         },
         {
           "name": "炮灰",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "反派",
           "count": 1,
           "category_count": 1
         },
@@ -176,18 +171,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 955000,
-          "new_count": 97,
-          "dropped_count": 78,
-          "read_count": 120,
-          "read_growth_total": 955000.0,
-          "active_days": 41
+          "score": 975000,
+          "new_count": 100,
+          "dropped_count": 80,
+          "read_count": 123,
+          "read_growth_total": 975000.0,
+          "active_days": 42
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 13,
+          "count": 12,
           "category_count": 1
         },
         {
