@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "prev_date": "2026-12-07",
+  "date": "2026-12-10",
+  "prev_date": "2026-12-09",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,18 +11,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 301000,
-          "new_count": 15,
-          "dropped_count": 15,
+          "score": 296000,
+          "new_count": 16,
+          "dropped_count": 16,
           "read_count": 21,
-          "read_growth_total": 301000.0,
+          "read_growth_total": 296000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 3,
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
+          "count": 2,
           "category_count": 1
         },
         {
@@ -31,12 +36,12 @@
           "category_count": 1
         },
         {
-          "name": "种田",
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "天灾",
+          "name": "基建",
           "count": 1,
           "category_count": 1
         }
@@ -51,23 +56,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 465000,
-          "new_count": 32,
-          "dropped_count": 32,
+          "score": 497000,
+          "new_count": 34,
+          "dropped_count": 34,
           "read_count": 42,
-          "read_growth_total": 465000.0,
+          "read_growth_total": 497000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 7,
+          "count": 8,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 3,
+          "count": 4,
           "category_count": 1
         },
         {
@@ -92,6 +97,11 @@
         },
         {
           "name": "异能",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "基建",
           "count": 1,
           "category_count": 1
         }
@@ -106,11 +116,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 719000,
-          "new_count": 59,
-          "dropped_count": 59,
+          "score": 760000,
+          "new_count": 60,
+          "dropped_count": 60,
           "read_count": 90,
-          "read_growth_total": 719000.0,
+          "read_growth_total": 760000.0,
           "active_days": 30
         }
       ],
@@ -122,7 +132,7 @@
         },
         {
           "name": "种田",
-          "count": 4,
+          "count": 5,
           "category_count": 1
         },
         {
@@ -146,11 +156,6 @@
           "category_count": 1
         },
         {
-          "name": "美食",
-          "count": 1,
-          "category_count": 1
-        },
-        {
           "name": "天灾",
           "count": 1,
           "category_count": 1
@@ -161,7 +166,7 @@
           "category_count": 1
         },
         {
-          "name": "远古",
+          "name": "基建",
           "count": 1,
           "category_count": 1
         }
@@ -176,28 +181,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1066000,
-          "new_count": 103,
-          "dropped_count": 83,
-          "read_count": 126,
-          "read_growth_total": 1066000.0,
-          "active_days": 43
+          "score": 1125000,
+          "new_count": 106,
+          "dropped_count": 86,
+          "read_count": 129,
+          "read_growth_total": 1125000.0,
+          "active_days": 44
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 11,
+          "count": 10,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 4,
-          "category_count": 1
-        },
-        {
-          "name": "反派",
-          "count": 3,
+          "count": 5,
           "category_count": 1
         },
         {
@@ -207,6 +207,11 @@
         },
         {
           "name": "重生",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "反派",
           "count": 2,
           "category_count": 1
         },
@@ -221,11 +226,6 @@
           "category_count": 1
         },
         {
-          "name": "团宠",
-          "count": 1,
-          "category_count": 1
-        },
-        {
           "name": "幼崽",
           "count": 1,
           "category_count": 1
@@ -236,17 +236,12 @@
           "category_count": 1
         },
         {
-          "name": "美食",
-          "count": 1,
-          "category_count": 1
-        },
-        {
           "name": "异能",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "远古",
+          "name": "基建",
           "count": 1,
           "category_count": 1
         }
