@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "prev_date": "2026-12-09",
+  "date": "2026-12-11",
+  "prev_date": "2026-12-10",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,11 +11,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 296000,
+          "score": 309000,
           "new_count": 16,
           "dropped_count": 16,
           "read_count": 21,
-          "read_growth_total": 296000.0,
+          "read_growth_total": 309000.0,
           "active_days": 7
         }
       ],
@@ -56,33 +56,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 497000,
-          "new_count": 34,
-          "dropped_count": 34,
+          "score": 531000,
+          "new_count": 35,
+          "dropped_count": 35,
           "read_count": 42,
-          "read_growth_total": 497000.0,
+          "read_growth_total": 531000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 8,
+          "count": 5,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 4,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 3,
-          "category_count": 1
-        },
-        {
-          "name": "重生",
-          "count": 1,
+          "count": 5,
           "category_count": 1
         },
         {
@@ -116,33 +106,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 760000,
-          "new_count": 60,
-          "dropped_count": 60,
+          "score": 805000,
+          "new_count": 61,
+          "dropped_count": 61,
           "read_count": 90,
-          "read_growth_total": 760000.0,
+          "read_growth_total": 805000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 10,
+          "count": 7,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 5,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 3,
-          "category_count": 1
-        },
-        {
-          "name": "重生",
-          "count": 1,
+          "count": 6,
           "category_count": 1
         },
         {
@@ -181,33 +161,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1125000,
-          "new_count": 106,
-          "dropped_count": 86,
-          "read_count": 129,
-          "read_growth_total": 1125000.0,
-          "active_days": 44
+          "score": 1185000,
+          "new_count": 108,
+          "dropped_count": 88,
+          "read_count": 132,
+          "read_growth_total": 1185000.0,
+          "active_days": 45
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 10,
+          "count": 7,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 5,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 3,
-          "category_count": 1
-        },
-        {
-          "name": "重生",
-          "count": 2,
+          "count": 6,
           "category_count": 1
         },
         {
@@ -218,6 +188,11 @@
         {
           "name": "天灾",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "重生",
+          "count": 1,
           "category_count": 1
         },
         {
