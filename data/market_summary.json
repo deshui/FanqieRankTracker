@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-13",
-  "prev_date": "2026-12-12",
+  "date": "2026-12-14",
+  "prev_date": "2026-12-13",
   "periods": {
     "7": {
       "period": "近 7 日",
-      "source": "rule",
-      "summary": "近 7 日暂无足够数据判断全站热点。",
+      "source": "ai",
+      "summary": "近7日综合赛道无数据，具体分类新增在读43.2万、增长作品21；新上榜题材种田4本居首，美食2本，甜宠、天灾各1本。编辑判断：样本仍偏薄，全站热点暂难定论，种田的连续性与美食能否接续值得优先跟踪。",
       "fallback_summary": "近 7 日暂无足够数据判断全站热点。",
       "hot_genres": [],
       "hot_types": [
         {
           "name": "",
-          "score": 369000,
-          "new_count": 19,
-          "dropped_count": 19,
+          "score": 432000,
+          "new_count": 18,
+          "dropped_count": 18,
           "read_count": 21,
-          "read_growth_total": 369000.0,
+          "read_growth_total": 432000.0,
           "active_days": 7
         }
       ],
@@ -26,12 +26,12 @@
           "category_count": 1
         },
         {
-          "name": "系统",
-          "count": 1,
+          "name": "美食",
+          "count": 2,
           "category_count": 1
         },
         {
-          "name": "美食",
+          "name": "甜宠",
           "count": 1,
           "category_count": 1
         },
@@ -39,28 +39,23 @@
           "name": "天灾",
           "count": 1,
           "category_count": 1
-        },
-        {
-          "name": "基建",
-          "count": 1,
-          "category_count": 1
         }
       ]
     },
     "14": {
       "period": "近 14 日",
-      "source": "rule",
-      "summary": "近 14 日暂无足够数据判断全站热点。",
+      "source": "ai",
+      "summary": "近14日综合赛道无数据，具体分类新增在读68.0万、增长作品42；新上榜题材种田6本领先，系统、美食各2本，甜宠、天灾各1本。编辑判断：数据量较7日抬升但仍不足，种田已现连续性，系统题材可列为次重点观察。",
       "fallback_summary": "近 14 日暂无足够数据判断全站热点。",
       "hot_genres": [],
       "hot_types": [
         {
           "name": "",
-          "score": 612000,
-          "new_count": 38,
-          "dropped_count": 38,
+          "score": 680000,
+          "new_count": 36,
+          "dropped_count": 37,
           "read_count": 42,
-          "read_growth_total": 612000.0,
+          "read_growth_total": 680000.0,
           "active_days": 14
         }
       ],
@@ -72,11 +67,16 @@
         },
         {
           "name": "系统",
-          "count": 3,
+          "count": 2,
           "category_count": 1
         },
         {
           "name": "美食",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "甜宠",
           "count": 1,
           "category_count": 1
         },
@@ -84,28 +84,23 @@
           "name": "天灾",
           "count": 1,
           "category_count": 1
-        },
-        {
-          "name": "基建",
-          "count": 1,
-          "category_count": 1
         }
       ]
     },
     "30": {
       "period": "近 30 日",
-      "source": "rule",
-      "summary": "近 30 日暂无足够数据判断全站热点。",
+      "source": "ai",
+      "summary": "近30日综合赛道无数据，具体分类新增在读97.2万、增长作品90；新上榜题材种田7本、系统4本、美食2本，幼崽、甜宠、天灾各1本。编辑判断：阅读增长主要来自具体分类，种田与系统已形成新书梯队，全站热点仍需更多样本确认。",
       "fallback_summary": "近 30 日暂无足够数据判断全站热点。",
       "hot_genres": [],
       "hot_types": [
         {
           "name": "",
-          "score": 893000,
-          "new_count": 64,
-          "dropped_count": 64,
+          "score": 972000,
+          "new_count": 61,
+          "dropped_count": 62,
           "read_count": 90,
-          "read_growth_total": 893000.0,
+          "read_growth_total": 972000.0,
           "active_days": 30
         }
       ],
@@ -117,7 +112,12 @@
         },
         {
           "name": "系统",
-          "count": 5,
+          "count": 4,
+          "category_count": 1
+        },
+        {
+          "name": "美食",
+          "count": 2,
           "category_count": 1
         },
         {
@@ -126,7 +126,7 @@
           "category_count": 1
         },
         {
-          "name": "美食",
+          "name": "甜宠",
           "count": 1,
           "category_count": 1
         },
@@ -134,29 +134,24 @@
           "name": "天灾",
           "count": 1,
           "category_count": 1
-        },
-        {
-          "name": "基建",
-          "count": 1,
-          "category_count": 1
         }
       ]
     },
     "all": {
       "period": "全部样本",
-      "source": "rule",
-      "summary": "全部样本暂无足够数据判断全站热点。",
+      "source": "ai",
+      "summary": "全部样本综合赛道无数据，具体分类新增在读138.7万、增长作品141；新上榜题材种田7本、系统4本，反派、美食、天灾各2本，重生、穿书、幼崽、甜宠各1本。编辑判断：新书供给向种田、系统集中，属可跟进方向，全站热点仍缺足够数据定论。",
       "fallback_summary": "全部样本暂无足够数据判断全站热点。",
       "hot_genres": [],
       "hot_types": [
         {
           "name": "",
-          "score": 1298000,
-          "new_count": 114,
-          "dropped_count": 94,
-          "read_count": 138,
-          "read_growth_total": 1298000.0,
-          "active_days": 47
+          "score": 1387000,
+          "new_count": 115,
+          "dropped_count": 96,
+          "read_count": 141,
+          "read_growth_total": 1387000.0,
+          "active_days": 48
         }
       ],
       "hot_themes": [
@@ -167,11 +162,16 @@
         },
         {
           "name": "系统",
-          "count": 5,
+          "count": 4,
           "category_count": 1
         },
         {
           "name": "反派",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "美食",
           "count": 2,
           "category_count": 1
         },
@@ -196,12 +196,7 @@
           "category_count": 1
         },
         {
-          "name": "美食",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "基建",
+          "name": "甜宠",
           "count": 1,
           "category_count": 1
         }
