@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "prev_date": "2026-12-14",
+  "date": "2026-12-16",
+  "prev_date": "2026-12-15",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,28 +11,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 476000,
-          "new_count": 19,
-          "dropped_count": 19,
-          "read_count": 21,
-          "read_growth_total": 476000.0,
+          "score": 404000,
+          "new_count": 20,
+          "dropped_count": 20,
+          "read_count": 20,
+          "read_growth_total": 404000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 8,
+          "count": 6,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "美食",
-          "count": 2,
+          "count": 4,
           "category_count": 1
         },
         {
@@ -41,12 +36,12 @@
           "category_count": 1
         },
         {
-          "name": "甜宠",
+          "name": "美食",
           "count": 1,
           "category_count": 1
         },
         {
-          "name": "天灾",
+          "name": "异能",
           "count": 1,
           "category_count": 1
         }
@@ -61,28 +56,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 703000,
-          "new_count": 36,
+          "score": 705000,
+          "new_count": 35,
           "dropped_count": 35,
-          "read_count": 42,
-          "read_growth_total": 703000.0,
+          "read_count": 41,
+          "read_growth_total": 705000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 9,
+          "count": 7,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 4,
-          "category_count": 1
-        },
-        {
-          "name": "美食",
-          "count": 2,
+          "count": 6,
           "category_count": 1
         },
         {
@@ -91,12 +81,17 @@
           "category_count": 1
         },
         {
-          "name": "甜宠",
+          "name": "美食",
           "count": 1,
           "category_count": 1
         },
         {
           "name": "天灾",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "异能",
           "count": 1,
           "category_count": 1
         }
@@ -111,27 +106,27 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1024000,
-          "new_count": 65,
-          "dropped_count": 65,
-          "read_count": 90,
-          "read_growth_total": 1024000.0,
+          "score": 1028000,
+          "new_count": 67,
+          "dropped_count": 67,
+          "read_count": 89,
+          "read_growth_total": 1028000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 11,
+          "count": 10,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 5,
+          "count": 8,
           "category_count": 1
         },
         {
-          "name": "美食",
+          "name": "异能",
           "count": 2,
           "category_count": 1
         },
@@ -146,7 +141,7 @@
           "category_count": 1
         },
         {
-          "name": "甜宠",
+          "name": "美食",
           "count": 1,
           "category_count": 1
         },
@@ -166,23 +161,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1451000,
-          "new_count": 119,
-          "dropped_count": 99,
-          "read_count": 144,
-          "read_growth_total": 1451000.0,
-          "active_days": 49
+          "score": 1470000,
+          "new_count": 123,
+          "dropped_count": 103,
+          "read_count": 146,
+          "read_growth_total": 1470000.0,
+          "active_days": 50
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 11,
+          "count": 10,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 5,
+          "count": 8,
           "category_count": 1
         },
         {
@@ -191,12 +186,12 @@
           "category_count": 1
         },
         {
-          "name": "美食",
+          "name": "天灾",
           "count": 2,
           "category_count": 1
         },
         {
-          "name": "天灾",
+          "name": "异能",
           "count": 2,
           "category_count": 1
         },
@@ -221,7 +216,7 @@
           "category_count": 1
         },
         {
-          "name": "甜宠",
+          "name": "美食",
           "count": 1,
           "category_count": 1
         }
