@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "prev_date": "2026-12-16",
+  "date": "2026-12-18",
+  "prev_date": "2026-12-17",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,18 +11,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 366000,
-          "new_count": 21,
+          "score": 345000,
+          "new_count": 20,
           "dropped_count": 21,
           "read_count": 20,
-          "read_growth_total": 366000.0,
+          "read_growth_total": 345000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 8,
+          "count": 5,
           "category_count": 1
         },
         {
@@ -51,18 +51,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 662000,
-          "new_count": 37,
+          "score": 654000,
+          "new_count": 36,
           "dropped_count": 37,
           "read_count": 41,
-          "read_growth_total": 662000.0,
+          "read_growth_total": 654000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 10,
+          "count": 7,
           "category_count": 1
         },
         {
@@ -96,18 +96,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1034000,
-          "new_count": 70,
+          "score": 1057000,
+          "new_count": 69,
           "dropped_count": 70,
           "read_count": 89,
-          "read_growth_total": 1034000.0,
+          "read_growth_total": 1057000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 12,
+          "count": 10,
           "category_count": 1
         },
         {
@@ -118,11 +118,6 @@
         {
           "name": "基建",
           "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "幼崽",
-          "count": 1,
           "category_count": 1
         },
         {
@@ -146,18 +141,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1491000,
-          "new_count": 127,
-          "dropped_count": 107,
-          "read_count": 149,
-          "read_growth_total": 1491000.0,
-          "active_days": 51
+          "score": 1530000,
+          "new_count": 128,
+          "dropped_count": 109,
+          "read_count": 152,
+          "read_growth_total": 1530000.0,
+          "active_days": 52
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 12,
+          "count": 10,
           "category_count": 1
         },
         {
