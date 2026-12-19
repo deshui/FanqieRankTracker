@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "prev_date": "2026-12-17",
+  "date": "2026-12-19",
+  "prev_date": "2026-12-18",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,23 +11,28 @@
       "hot_types": [
         {
           "name": "",
-          "score": 345000,
-          "new_count": 20,
-          "dropped_count": 21,
+          "score": 321000,
+          "new_count": 19,
+          "dropped_count": 18,
           "read_count": 20,
-          "read_growth_total": 345000.0,
+          "read_growth_total": 321000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 5,
+          "count": 7,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 3,
+          "count": 4,
+          "category_count": 1
+        },
+        {
+          "name": "反派",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -51,28 +56,33 @@
       "hot_types": [
         {
           "name": "",
-          "score": 654000,
-          "new_count": 36,
+          "score": 659000,
+          "new_count": 37,
           "dropped_count": 37,
           "read_count": 41,
-          "read_growth_total": 654000.0,
+          "read_growth_total": 659000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 7,
+          "count": 10,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 4,
+          "count": 5,
           "category_count": 1
         },
         {
           "name": "基建",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "反派",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -96,28 +106,33 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1057000,
-          "new_count": 69,
+          "score": 1077000,
+          "new_count": 70,
           "dropped_count": 70,
           "read_count": 89,
-          "read_growth_total": 1057000.0,
+          "read_growth_total": 1077000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 10,
+          "count": 13,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 7,
+          "count": 8,
           "category_count": 1
         },
         {
           "name": "基建",
           "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "反派",
+          "count": 1,
           "category_count": 1
         },
         {
@@ -141,28 +156,28 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1530000,
-          "new_count": 128,
-          "dropped_count": 109,
-          "read_count": 152,
-          "read_growth_total": 1530000.0,
-          "active_days": 52
+          "score": 1566000,
+          "new_count": 130,
+          "dropped_count": 110,
+          "read_count": 155,
+          "read_growth_total": 1566000.0,
+          "active_days": 53
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 10,
+          "count": 13,
           "category_count": 1
         },
         {
           "name": "系统",
-          "count": 7,
+          "count": 8,
           "category_count": 1
         },
         {
           "name": "反派",
-          "count": 2,
+          "count": 3,
           "category_count": 1
         },
         {
