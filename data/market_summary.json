@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "prev_date": "2026-12-19",
+  "date": "2026-12-21",
+  "prev_date": "2026-12-20",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,11 +11,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 297000,
-          "new_count": 16,
+          "score": 238000,
+          "new_count": 17,
           "dropped_count": 16,
           "read_count": 20,
-          "read_growth_total": 297000.0,
+          "read_growth_total": 238000.0,
           "active_days": 7
         }
       ],
@@ -27,11 +27,16 @@
         },
         {
           "name": "系统",
-          "count": 4,
+          "count": 5,
           "category_count": 1
         },
         {
           "name": "反派",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "青梅竹马",
           "count": 1,
           "category_count": 1
         },
@@ -51,11 +56,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 666000,
+          "score": 670000,
           "new_count": 35,
-          "dropped_count": 35,
+          "dropped_count": 34,
           "read_count": 41,
-          "read_growth_total": 666000.0,
+          "read_growth_total": 670000.0,
           "active_days": 14
         }
       ],
@@ -67,7 +72,7 @@
         },
         {
           "name": "系统",
-          "count": 5,
+          "count": 6,
           "category_count": 1
         },
         {
@@ -94,6 +99,11 @@
           "name": "天灾",
           "count": 1,
           "category_count": 1
+        },
+        {
+          "name": "青梅竹马",
+          "count": 1,
+          "category_count": 1
         }
       ]
     },
@@ -106,11 +116,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1088000,
-          "new_count": 68,
-          "dropped_count": 68,
+          "score": 1101000,
+          "new_count": 69,
+          "dropped_count": 69,
           "read_count": 89,
-          "read_growth_total": 1088000.0,
+          "read_growth_total": 1101000.0,
           "active_days": 30
         }
       ],
@@ -122,7 +132,7 @@
         },
         {
           "name": "系统",
-          "count": 7,
+          "count": 8,
           "category_count": 1
         },
         {
@@ -149,6 +159,11 @@
           "name": "天灾",
           "count": 1,
           "category_count": 1
+        },
+        {
+          "name": "青梅竹马",
+          "count": 1,
+          "category_count": 1
         }
       ]
     },
@@ -161,12 +176,12 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1595000,
-          "new_count": 130,
-          "dropped_count": 110,
-          "read_count": 158,
-          "read_growth_total": 1595000.0,
-          "active_days": 54
+          "score": 1625000,
+          "new_count": 132,
+          "dropped_count": 112,
+          "read_count": 161,
+          "read_growth_total": 1625000.0,
+          "active_days": 55
         }
       ],
       "hot_themes": [
@@ -177,7 +192,7 @@
         },
         {
           "name": "系统",
-          "count": 8,
+          "count": 9,
           "category_count": 1
         },
         {
@@ -217,6 +232,11 @@
         },
         {
           "name": "美食",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "青梅竹马",
           "count": 1,
           "category_count": 1
         }
