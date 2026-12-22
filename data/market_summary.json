@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "prev_date": "2026-12-20",
+  "date": "2026-12-22",
+  "prev_date": "2026-12-21",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,23 +11,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 238000,
-          "new_count": 17,
-          "dropped_count": 16,
+          "score": 204000,
+          "new_count": 14,
+          "dropped_count": 14,
           "read_count": 20,
-          "read_growth_total": 238000.0,
+          "read_growth_total": 204000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
-          "name": "种田",
-          "count": 6,
+          "name": "系统",
+          "count": 4,
           "category_count": 1
         },
         {
-          "name": "系统",
-          "count": 5,
+          "name": "种田",
+          "count": 3,
           "category_count": 1
         },
         {
@@ -37,11 +37,6 @@
         },
         {
           "name": "青梅竹马",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "基建",
           "count": 1,
           "category_count": 1
         }
@@ -56,18 +51,18 @@
       "hot_types": [
         {
           "name": "",
-          "score": 670000,
-          "new_count": 35,
-          "dropped_count": 34,
+          "score": 680000,
+          "new_count": 33,
+          "dropped_count": 33,
           "read_count": 41,
-          "read_growth_total": 670000.0,
+          "read_growth_total": 680000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 10,
+          "count": 9,
           "category_count": 1
         },
         {
@@ -87,11 +82,6 @@
         },
         {
           "name": "美食",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "豪门",
           "count": 1,
           "category_count": 1
         },
@@ -116,28 +106,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1101000,
-          "new_count": 69,
-          "dropped_count": 69,
+          "score": 1124000,
+          "new_count": 68,
+          "dropped_count": 68,
           "read_count": 89,
-          "read_growth_total": 1101000.0,
+          "read_growth_total": 1124000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "种田",
-          "count": 13,
+          "count": 9,
           "category_count": 1
         },
         {
           "name": "系统",
           "count": 8,
-          "category_count": 1
-        },
-        {
-          "name": "豪门",
-          "count": 4,
           "category_count": 1
         },
         {
@@ -176,28 +161,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1625000,
-          "new_count": 132,
-          "dropped_count": 112,
-          "read_count": 161,
-          "read_growth_total": 1625000.0,
-          "active_days": 55
+          "score": 1655000,
+          "new_count": 133,
+          "dropped_count": 113,
+          "read_count": 164,
+          "read_growth_total": 1655000.0,
+          "active_days": 56
         }
       ],
       "hot_themes": [
-        {
-          "name": "种田",
-          "count": 13,
-          "category_count": 1
-        },
         {
           "name": "系统",
           "count": 9,
           "category_count": 1
         },
         {
-          "name": "豪门",
-          "count": 4,
+          "name": "种田",
+          "count": 9,
           "category_count": 1
         },
         {
