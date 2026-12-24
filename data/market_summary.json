@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "prev_date": "2026-12-22",
+  "date": "2026-12-24",
+  "prev_date": "2026-12-23",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,11 +11,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 213000,
-          "new_count": 12,
-          "dropped_count": 12,
+          "score": 223000,
+          "new_count": 10,
+          "dropped_count": 10,
           "read_count": 21,
-          "read_growth_total": 213000.0,
+          "read_growth_total": 223000.0,
           "active_days": 7
         }
       ],
@@ -26,12 +26,17 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 3,
+          "name": "反派",
+          "count": 1,
           "category_count": 1
         },
         {
-          "name": "反派",
+          "name": "种田",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
           "count": 1,
           "category_count": 1
         },
@@ -56,11 +61,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 617000,
-          "new_count": 32,
-          "dropped_count": 32,
+          "score": 589000,
+          "new_count": 31,
+          "dropped_count": 31,
           "read_count": 41,
-          "read_growth_total": 617000.0,
+          "read_growth_total": 589000.0,
           "active_days": 14
         }
       ],
@@ -72,67 +77,7 @@
         },
         {
           "name": "种田",
-          "count": 8,
-          "category_count": 1
-        },
-        {
-          "name": "基建",
-          "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "反派",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "美食",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "修仙",
-          "count": 1,
-          "category_count": 1
-        },
-        {
-          "name": "青梅竹马",
-          "count": 1,
-          "category_count": 1
-        }
-      ]
-    },
-    "30": {
-      "period": "近 30 日",
-      "source": "rule",
-      "summary": "近 30 日暂无足够数据判断全站热点。",
-      "fallback_summary": "近 30 日暂无足够数据判断全站热点。",
-      "hot_genres": [],
-      "hot_types": [
-        {
-          "name": "",
-          "score": 1135000,
-          "new_count": 67,
-          "dropped_count": 67,
-          "read_count": 89,
-          "read_growth_total": 1135000.0,
-          "active_days": 30
-        }
-      ],
-      "hot_themes": [
-        {
-          "name": "系统",
-          "count": 10,
-          "category_count": 1
-        },
-        {
-          "name": "种田",
-          "count": 8,
-          "category_count": 1
-        },
-        {
-          "name": "基建",
-          "count": 2,
+          "count": 6,
           "category_count": 1
         },
         {
@@ -147,6 +92,71 @@
         },
         {
           "name": "天灾",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "修仙",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "青梅竹马",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "基建",
+          "count": 1,
+          "category_count": 1
+        }
+      ]
+    },
+    "30": {
+      "period": "近 30 日",
+      "source": "rule",
+      "summary": "近 30 日暂无足够数据判断全站热点。",
+      "fallback_summary": "近 30 日暂无足够数据判断全站热点。",
+      "hot_genres": [],
+      "hot_types": [
+        {
+          "name": "",
+          "score": 1146000,
+          "new_count": 68,
+          "dropped_count": 68,
+          "read_count": 89,
+          "read_growth_total": 1146000.0,
+          "active_days": 30
+        }
+      ],
+      "hot_themes": [
+        {
+          "name": "系统",
+          "count": 11,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
+          "count": 7,
+          "category_count": 1
+        },
+        {
+          "name": "天灾",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "基建",
+          "count": 2,
+          "category_count": 1
+        },
+        {
+          "name": "反派",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "美食",
           "count": 1,
           "category_count": 1
         },
@@ -171,23 +181,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1683000,
-          "new_count": 135,
-          "dropped_count": 115,
-          "read_count": 167,
-          "read_growth_total": 1683000.0,
-          "active_days": 57
+          "score": 1714000,
+          "new_count": 137,
+          "dropped_count": 117,
+          "read_count": 170,
+          "read_growth_total": 1714000.0,
+          "active_days": 58
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 11,
+          "count": 12,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 8,
+          "count": 7,
           "category_count": 1
         },
         {
@@ -197,7 +207,7 @@
         },
         {
           "name": "天灾",
-          "count": 2,
+          "count": 3,
           "category_count": 1
         },
         {
