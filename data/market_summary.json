@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "prev_date": "2026-12-25",
+  "date": "2026-12-27",
+  "prev_date": "2026-12-26",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,11 +11,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 205000,
-          "new_count": 10,
-          "dropped_count": 10,
+          "score": 214000,
+          "new_count": 12,
+          "dropped_count": 12,
           "read_count": 21,
-          "read_growth_total": 205000.0,
+          "read_growth_total": 214000.0,
           "active_days": 7
         }
       ],
@@ -26,7 +26,22 @@
           "category_count": 1
         },
         {
+          "name": "空间",
+          "count": 1,
+          "category_count": 1
+        },
+        {
           "name": "反派",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "种田",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "废土",
           "count": 1,
           "category_count": 1
         },
@@ -51,23 +66,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 526000,
-          "new_count": 29,
+          "score": 511000,
+          "new_count": 28,
           "dropped_count": 28,
           "read_count": 41,
-          "read_growth_total": 526000.0,
+          "read_growth_total": 511000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 9,
+          "count": 8,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 6,
+          "count": 7,
           "category_count": 1
         },
         {
@@ -76,7 +91,12 @@
           "category_count": 1
         },
         {
-          "name": "美食",
+          "name": "空间",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "废土",
           "count": 1,
           "category_count": 1
         },
@@ -106,23 +126,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1143000,
-          "new_count": 68,
-          "dropped_count": 68,
+          "score": 1155000,
+          "new_count": 69,
+          "dropped_count": 69,
           "read_count": 89,
-          "read_growth_total": 1143000.0,
+          "read_growth_total": 1155000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 12,
+          "count": 11,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 7,
+          "count": 8,
           "category_count": 1
         },
         {
@@ -141,7 +161,17 @@
           "category_count": 1
         },
         {
+          "name": "空间",
+          "count": 1,
+          "category_count": 1
+        },
+        {
           "name": "美食",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "废土",
           "count": 1,
           "category_count": 1
         },
@@ -161,23 +191,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1771000,
-          "new_count": 140,
-          "dropped_count": 120,
-          "read_count": 176,
-          "read_growth_total": 1771000.0,
-          "active_days": 60
+          "score": 1809000,
+          "new_count": 142,
+          "dropped_count": 122,
+          "read_count": 179,
+          "read_growth_total": 1809000.0,
+          "active_days": 61
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 12,
+          "count": 11,
           "category_count": 1
         },
         {
           "name": "种田",
-          "count": 7,
+          "count": 8,
           "category_count": 1
         },
         {
@@ -206,12 +236,22 @@
           "category_count": 1
         },
         {
+          "name": "空间",
+          "count": 1,
+          "category_count": 1
+        },
+        {
           "name": "幼崽",
           "count": 1,
           "category_count": 1
         },
         {
           "name": "美食",
+          "count": 1,
+          "category_count": 1
+        },
+        {
+          "name": "废土",
           "count": 1,
           "category_count": 1
         },
