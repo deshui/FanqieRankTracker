@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "prev_date": "2026-12-31",
+  "date": "2027-01-02",
+  "prev_date": "2027-01-01",
   "periods": {
     "7": {
       "period": "近 7 日",
@@ -11,11 +11,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 244000,
-          "new_count": 7,
-          "dropped_count": 7,
+          "score": 237000,
+          "new_count": 5,
+          "dropped_count": 5,
           "read_count": 21,
-          "read_growth_total": 244000.0,
+          "read_growth_total": 237000.0,
           "active_days": 7
         }
       ],
@@ -28,11 +28,6 @@
         {
           "name": "种田",
           "count": 2,
-          "category_count": 1
-        },
-        {
-          "name": "系统",
-          "count": 1,
           "category_count": 1
         },
         {
@@ -51,11 +46,11 @@
       "hot_types": [
         {
           "name": "",
-          "score": 450000,
-          "new_count": 17,
-          "dropped_count": 16,
+          "score": 442000,
+          "new_count": 15,
+          "dropped_count": 15,
           "read_count": 42,
-          "read_growth_total": 450000.0,
+          "read_growth_total": 442000.0,
           "active_days": 14
         }
       ],
@@ -66,12 +61,12 @@
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 3,
+          "name": "空间",
+          "count": 2,
           "category_count": 1
         },
         {
-          "name": "空间",
+          "name": "种田",
           "count": 2,
           "category_count": 1
         },
@@ -106,23 +101,23 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1215000,
-          "new_count": 57,
-          "dropped_count": 57,
+          "score": 1179000,
+          "new_count": 55,
+          "dropped_count": 55,
           "read_count": 89,
-          "read_growth_total": 1215000.0,
+          "read_growth_total": 1179000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
-          "name": "系统",
-          "count": 10,
+          "name": "种田",
+          "count": 9,
           "category_count": 1
         },
         {
-          "name": "种田",
-          "count": 9,
+          "name": "系统",
+          "count": 8,
           "category_count": 1
         },
         {
@@ -171,12 +166,12 @@
       "hot_types": [
         {
           "name": "",
-          "score": 1980000,
+          "score": 2008000,
           "new_count": 145,
           "dropped_count": 125,
-          "read_count": 194,
-          "read_growth_total": 1980000.0,
-          "active_days": 66
+          "read_count": 197,
+          "read_growth_total": 2008000.0,
+          "active_days": 67
         }
       ],
       "hot_themes": [
